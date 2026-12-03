@@ -19,7 +19,8 @@ export default defineConfig({
           { text: 'Práctica 1: Aspirador autónomo', link: '/practica-1' },
           { text: 'Práctica 2: Sigue-líneas', link: '/practica-2' },
           { text: 'Práctica 3: Evita obstáculos', link: '/practica-3' },
-          { text: 'Práctica 4: Global Navigation (Taxi Autónomo)', link: '/practica-4' }
+          { text: 'Práctica 4: Global Navigation (Taxi Autónomo)', link: '/practica-4' },
+          { text: 'Práctica 5: Laser Mapping', link: '/practica-5' },
         ]
       }
     ],
